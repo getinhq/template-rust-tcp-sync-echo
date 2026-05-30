@@ -1,0 +1,6 @@
+[package]
+name = "template-rust-tcp-sync-echo"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
